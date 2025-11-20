@@ -1,0 +1,62 @@
+/* ממלא את כל המסך */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* מרכז את המסך של הבחירה */
+#difficultyScreen {
+    position: fixed;
+    margin-bottom: 20px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background-color: #f0f0f0;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #999;
+    z-index: 500;
+}
+#gameScreen p {
+    margin: 10px 0; /* קצת מרווח בין הפסקאות במסך המשחק */
+}
+
+/* מציג את הבחירה למעלה */
+#selectedDifficulty {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    z-index: 1000;  /* תמיד מעל המסך */
+    text-align: center;
+}
+
+#toast {
+    visibility: hidden;
+    min-width: 200px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    border-radius: 8px;
+    padding: 12px;
+    position: fixed;
+    z-index: 9999;
+    left: 50%;
+    bottom: 30px;
+    transform: translateX(-50%);
+    font-size: 18px;
+    opacity: 0;
+    transition: opacity 0.5s, bottom 0.5s;
+}
+
+#toast.show {
+    visibility: visible;
+    opacity: 1;
+    bottom: 50px;
+}
+

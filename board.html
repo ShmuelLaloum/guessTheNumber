@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>guess the number</title>
+  <link rel="stylesheet" href="look.css">
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+</head>
+<body>
+
+    <div id="nameScreen" style="text-align:center; margin-top:50px;">
+    <h1>מה שמך?</h1>
+    <input type="text" id="playerNameInput" placeholder="הזן שם" />
+    <button id="startNameBtn">המשך</button>
+</div>
+
+<div id="difficultyScreen" style="display:none;">
+    <h1>בחר את רמת הקושי</h1>
+    <button id="easyBtn">קל</button>
+    <button id="medBtn">בינוני</button>
+    <button id="hardBtn">קשה</button>
+</div>
+
+<div id="gameScreen" style="display:none; text-align:center; margin-top:50px;">
+    <p id="selectedDifficulty"></p>
+    <p>נחש את המספר!</p>
+    <input type="number" id="guessInput" placeholder="הזן מספר">
+    <button id="guessBtn">נחש</button>
+    <p id="feedback"></p>
+    <p id="attemptsLeft"></p>
+    <button id="newGameBtn" style="display:none;">משחק חדש</button>
+    <button id="resetPlayerScoresBtn">איפוס שיאים</button>
+</div>
+
+<div id="scoresScreen" style="display:none; text-align:center; margin-top:30px;">
+    <h2>שיאים</h2>
+    <ul id="scoresList"></ul>
+    <button id="backBtn">חזרה</button>
+</div>
+<div id="toast"></div>
+<script src="game.js"></script>
+</body>
+
+</html>
